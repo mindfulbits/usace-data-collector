@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-31T11:45:07.362Z",
+  "lastUpdated": "2026-12-31T19:14:50.078Z",
   "plant": "Buford Dam/Lake Sidney Lanier",
-  "totalSchedules": 4,
+  "totalSchedules": 5,
   "statistics": {
-    "totalDays": 4,
-    "scrapedAt": "2026-12-31T11:45:07.362Z",
-    "totalPeriods": 95,
+    "totalDays": 5,
+    "scrapedAt": "2026-12-31T19:14:50.079Z",
+    "totalPeriods": 118,
     "averageGeneration": 9,
     "peakGeneration": 86,
     "minGeneration": 6
@@ -160,6 +160,6 @@
         "source": "USACE Real-time"
       }
     ],
-    "scrapedAt": "2026-12-31T11:45:07.698Z"
+    "scrapedAt": "2026-12-31T19:14:50.352Z"
   }
 }
