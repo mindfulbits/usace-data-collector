@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T19:14:50.078Z",
+  "timestamp": "2027-01-01T01:01:03.358Z",
   "plant": "Buford Dam/Lake Sidney Lanier",
   "plantId": "2",
   "source": "USACE Hydropower Website",
@@ -154,7 +154,7 @@
           "source": "USACE Real-time"
         }
       ],
-      "scrapedAt": "2026-12-31T19:14:50.352Z"
+      "scrapedAt": "2027-01-01T01:01:05.734Z"
     },
     "12/27/2026": {
       "date": "12/27/2026",
@@ -306,7 +306,7 @@
           "source": "USACE Real-time"
         }
       ],
-      "scrapedAt": "2026-12-31T19:14:50.618Z"
+      "scrapedAt": "2027-01-01T01:01:06.075Z"
     },
     "12/29/2026": {
       "date": "12/29/2026",
@@ -452,7 +452,7 @@
           "source": "USACE Real-time"
         }
       ],
-      "scrapedAt": "2026-12-31T19:14:50.874Z"
+      "scrapedAt": "2027-01-01T01:01:06.383Z"
     },
     "12/30/2026": {
       "date": "12/30/2026",
@@ -604,7 +604,7 @@
           "source": "USACE Real-time"
         }
       ],
-      "scrapedAt": "2026-12-31T19:14:51.133Z"
+      "scrapedAt": "2027-01-01T01:01:06.754Z"
     },
     "1/1/2027": {
       "date": "1/1/2027",
@@ -750,12 +750,12 @@
           "source": "USACE Real-time"
         }
       ],
-      "scrapedAt": "2026-12-31T19:14:51.362Z"
+      "scrapedAt": "2027-01-01T01:01:08.552Z"
     }
   },
   "statistics": {
     "totalDays": 5,
-    "scrapedAt": "2026-12-31T19:14:50.079Z",
+    "scrapedAt": "2027-01-01T01:01:03.358Z",
     "totalPeriods": 118,
     "averageGeneration": 9,
     "peakGeneration": 86,
